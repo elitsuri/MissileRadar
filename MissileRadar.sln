@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "MissileRadar", "MissileRadar\MissileRadar.vcxproj", "{A002462A-BB47-47FE-B662-2AE6A5D4E089}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A002462A-BB47-47FE-B662-2AE6A5D4E089}.Debug|x64.ActiveCfg = Debug|x64
+		{A002462A-BB47-47FE-B662-2AE6A5D4E089}.Debug|x64.Build.0 = Debug|x64
+		{A002462A-BB47-47FE-B662-2AE6A5D4E089}.Release|x64.ActiveCfg = Release|x64
+		{A002462A-BB47-47FE-B662-2AE6A5D4E089}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AEC412EA-F7DD-4339-B3D6-5EAE2F4B9957}
+	EndGlobalSection
+EndGlobal
